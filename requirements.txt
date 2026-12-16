@@ -1,0 +1,6 @@
+Pillow==12.1.1
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+faiss-cpu==1.16.1
+modal==1.7.0
+requests==2.34.2

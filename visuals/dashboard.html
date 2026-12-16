@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cancer Errors — Visual Integrity &amp; Provenance Dashboard</title>
+  <style>
+    :root {
+      --bg: #fcfcfb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --teal: #0f766e;
+      --vermilion: #c2410c;
+    }
+    body {
+      margin: 0;
+      padding: 2.2rem 1.5rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1.2rem; margin-bottom: 2rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.9rem; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); margin: 0; font-size: 1.02rem; }
+    .notice {
+      margin-top: 1rem;
+      padding: 0.75rem 1rem;
+      background: #fff7ed;
+      border-left: 3px solid var(--vermilion);
+      font-size: 0.9rem;
+      color: #7c2d12;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem 1.15rem;
+    }
+    .kpi .num { font-size: 1.65rem; font-weight: 700; color: var(--teal); }
+    .kpi .lbl { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+    .chart-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.2rem;
+      margin-bottom: 1.8rem;
+    }
+    .chart-card img { width: 100%; height: auto; display: block; }
+    .caption { font-size: 0.86rem; color: var(--muted); margin: 0.7rem 0 0; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Pediatric Oncology Figure Integrity Audit</h1>
+      <p class="subtitle">Visual progress, benchmark calibration, and Tier 1 OpenAlex + PMC AWS S3 screening summary (2016–2026)</p>
+      <div class="notice">
+        <strong>Scientific Integrity Standard:</strong> Automated image overlaps are strictly <em>candidates for human verification</em>, never accusations of misconduct. All outputs remain local and private pending independent verification against original publisher figures, legends, errata, and raw data disclosures.
+      </div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><div class="num">2,704</div><div class="lbl">Tier 1 Pediatric PMCIDs (11 cancers)</div></div>
+      <div class="kpi"><div class="num">25 / 25</div><div class="lbl">Oncology Benchmark Recall (0 FP)</div></div>
+      <div class="kpi"><div class="num">25&times;</div><div class="lbl">Engine Speedup (37.4m &rarr; 1.5m)</div></div>
+      <div class="kpi"><div class="num">1,972</div><div class="lbl">High-Res Figures Cached on Modal</div></div>
+    </div>
+
+    
+            <section class="chart-card">
+              <img src="01_pediatric_cancer_coverage.png" alt="Pediatric Cancer Coverage" />
+              <p class="caption">Figure 1: Tier 1 OpenAlex OA pediatric oncology papers across 11 childhood cancers, highlighting experimental-imaging-likely share.</p>
+            </section>
+            
+            <section class="chart-card">
+              <img src="02_forensics_benchmark.png" alt="Forensics Engine Benchmark" />
+              <p class="caption">Figure 2: Runtime speedup and false-positive reduction on the 366-figure neuroblastoma pilot alongside 100% recall / 0 FP oncology benchmark results.</p>
+            </section>
+            
+            <section class="chart-card">
+              <img src="03_top_pi_clusters.png" alt="Top 15 Pediatric Oncology PI Clusters" />
+              <p class="caption">Figure 3: Most-cited senior/last authors in Tier 1 pediatric oncology whose 2016–2026 OA PMC output is clustered for cross-paper screening.</p>
+            </section>
+            
+            <section class="chart-card">
+              <img src="04_modal_tier1_funnel.png" alt="Tier 1 500-Paper Modal Screening Funnel" />
+              <p class="caption">Figure 4: End-to-end paper acquisition and figure screening funnel on Modal (32x parallel download/RootSIFT + 16-vCPU/64GB screening).</p>
+            </section>
+            
+
+    <footer>
+      Visual design follows Saloni Dattani's Guide to Data Visualization (zero baselines, direct annotations, colorblind-safe palette, full provenance footnotes).
+      See <code>GOVERNANCE_LOG.md</code> and <code>provenance/governance-trail/</code> for SHA-256 hash-chained audit verification.
+    </footer>
+  </div>
+</body>
+</html>

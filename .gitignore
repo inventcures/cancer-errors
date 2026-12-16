@@ -1,0 +1,30 @@
+# Secrets & local credentials (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+
+# Python / virtualenv / caches
+.venv/
+.deps/
+__pycache__/
+*.pyc
+.ruff_cache/
+.feature_cache/
+
+# Databases & local bulk corpora / raw review dumps
+*.sqlite
+*.db
+pilot/
+pilot-review/
+demo/
+demo-report/
+replication/
+replication-review/
+validation/
+corpus/
+tier1-500-review/
+tier1-full-review/
+tier1/tier1_500_raw.json
+tier1/tier1_enriched_600.json
+provenance/

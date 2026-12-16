@@ -1,0 +1,628 @@
+{
+  "total_papers": 2704,
+  "seed_papers": 932,
+  "top_pis_selected": 100,
+  "year_range": "2016-2026",
+  "pediatric_class_counts": {
+    "mixed_age": 1225,
+    "adult_only": 413,
+    "pediatric_preclinical": 395,
+    "pediatric_clinical": 671
+  },
+  "cancer_type_counts": {
+    "neuroblastoma": 185,
+    "ependymoma_hepatoblastoma": 110,
+    "ewing_sarcoma": 117,
+    "osteosarcoma": 165,
+    "retinoblastoma": 118,
+    "medulloblastoma": 132,
+    "dipg_dmg": 112,
+    "rhabdomyosarcoma": 101,
+    "pediatric_all": 97,
+    "pediatric_aml": 91,
+    "wilms_tumor": 105
+  },
+  "experimental_imaging_likely_count": 842,
+  "top_pis": [
+    {
+      "id": "A5051948022",
+      "name": "Jill S. Barnholtz\u2010Sloan",
+      "seed_citations": 6159,
+      "seed_papers": 4
+    },
+    {
+      "id": "A5022800990",
+      "name": "Michelle Monje",
+      "seed_citations": 3778,
+      "seed_papers": 12
+    },
+    {
+      "id": "A5087779758",
+      "name": "Crystal Lee Mackall",
+      "seed_citations": 3234,
+      "seed_papers": 9
+    },
+    {
+      "id": "A5100644772",
+      "name": "Michael D. Taylor",
+      "seed_citations": 2988,
+      "seed_papers": 8
+    },
+    {
+      "id": "A5013602009",
+      "name": "Kurt Engeland",
+      "seed_citations": 2726,
+      "seed_papers": 4
+    },
+    {
+      "id": "A5031621086",
+      "name": "Chris Jones",
+      "seed_citations": 2560,
+      "seed_papers": 4
+    },
+    {
+      "id": "A5046168756",
+      "name": "Paul A. Northcott",
+      "seed_citations": 2228,
+      "seed_papers": 8
+    },
+    {
+      "id": "A5048744038",
+      "name": "Charles Grenfell Mullighan",
+      "seed_citations": 2145,
+      "seed_papers": 6
+    },
+    {
+      "id": "A5043714628",
+      "name": "Jean J. Zhao",
+      "seed_citations": 2051,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5018363328",
+      "name": "Ching\u2010Hon Pui",
+      "seed_citations": 1687,
+      "seed_papers": 9
+    },
+    {
+      "id": "A5020324479",
+      "name": "Ingo K. Mellinghoff",
+      "seed_citations": 1587,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5001104743",
+      "name": "Shreyaskumar R. Patel",
+      "seed_citations": 1573,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5083808934",
+      "name": "Douglas S. Hawkins",
+      "seed_citations": 1498,
+      "seed_papers": 5
+    },
+    {
+      "id": "A5024463077",
+      "name": "Angelo Paolo Dei Tos",
+      "seed_citations": 1436,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5049490094",
+      "name": "Soheil Meshinchi",
+      "seed_citations": 1403,
+      "seed_papers": 7
+    },
+    {
+      "id": "A5045419282",
+      "name": "Geoffrey Ira Shapiro",
+      "seed_citations": 1317,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5052975894",
+      "name": "Josep Maria Llovet",
+      "seed_citations": 1232,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5034641400",
+      "name": "Gerard J.M. Martens",
+      "seed_citations": 1216,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5107115341",
+      "name": "Peter Lichter",
+      "seed_citations": 1163,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5017638182",
+      "name": "Javed Iqbal Khan",
+      "seed_citations": 1144,
+      "seed_papers": 6
+    },
+    {
+      "id": "A5086786876",
+      "name": "Cristina R. Antonescu",
+      "seed_citations": 1136,
+      "seed_papers": 6
+    },
+    {
+      "id": "A5102702272",
+      "name": "Seung Jun Shin",
+      "seed_citations": 1136,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5071215602",
+      "name": "Steven C. Clifford",
+      "seed_citations": 1040,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5067510543",
+      "name": "Sam Behjati",
+      "seed_citations": 1032,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5035585356",
+      "name": "James N. Kochenderfer",
+      "seed_citations": 981,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5025451142",
+      "name": "Scott W. Lowe",
+      "seed_citations": 873,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5006363663",
+      "name": "Sharon A. Savage",
+      "seed_citations": 836,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5068790564",
+      "name": "Jan Marcel Skotheim",
+      "seed_citations": 833,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5011985711",
+      "name": "Kimberly Stegmaier",
+      "seed_citations": 821,
+      "seed_papers": 5
+    },
+    {
+      "id": "A5103025341",
+      "name": "Hui\u2010Wen Lo",
+      "seed_citations": 818,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5061143289",
+      "name": "Ljiljana \u0160erman",
+      "seed_citations": 818,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5023634801",
+      "name": "Michael A. Dyer",
+      "seed_citations": 798,
+      "seed_papers": 4
+    },
+    {
+      "id": "A5115602242",
+      "name": "Jichun Yang",
+      "seed_citations": 789,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5120957903",
+      "name": "Quan Cheng",
+      "seed_citations": 770,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5085873078",
+      "name": "Neyssa M. Marina",
+      "seed_citations": 762,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5067800417",
+      "name": "Peter S. Nelson",
+      "seed_citations": 749,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5067969166",
+      "name": "Maryam Fouladi",
+      "seed_citations": 730,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5018379179",
+      "name": "Scott L. Pomeroy",
+      "seed_citations": 729,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5063492133",
+      "name": "Eytan Ruppin",
+      "seed_citations": 710,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5069036413",
+      "name": "Eugenie S. Kleinerman",
+      "seed_citations": 689,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5008771555",
+      "name": "Haiyan Hu",
+      "seed_citations": 681,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5111607029",
+      "name": "Melvyn F. Greaves",
+      "seed_citations": 679,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5077440294",
+      "name": "Stephan A. Grupp",
+      "seed_citations": 664,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5001281739",
+      "name": "Elizabeth Jones Perlman",
+      "seed_citations": 659,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5022582448",
+      "name": "Shom Goel",
+      "seed_citations": 657,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5087011923",
+      "name": "Tom Vanden Berghe",
+      "seed_citations": 656,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5064443693",
+      "name": "Moriah Louise Szpara",
+      "seed_citations": 655,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5026066701",
+      "name": "Sriram Venneti",
+      "seed_citations": 642,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5059262359",
+      "name": "Leslie L. Robison",
+      "seed_citations": 635,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5041096535",
+      "name": "Stefan Michael Pfister",
+      "seed_citations": 627,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5052878064",
+      "name": "Jeremy Whelan",
+      "seed_citations": 609,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5100654810",
+      "name": "Shusen Zheng",
+      "seed_citations": 603,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5001982492",
+      "name": "Anna Kulidjian",
+      "seed_citations": 601,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5057196933",
+      "name": "Cliona M. Rooney",
+      "seed_citations": 588,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5045426069",
+      "name": "Michael D. Hogarty",
+      "seed_citations": 588,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5016016418",
+      "name": "Lisa Diller",
+      "seed_citations": 583,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5005984345",
+      "name": "Javad Nazarian",
+      "seed_citations": 582,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5108281876",
+      "name": "Mar\u00eda Del Valle Ju\u00e1rez",
+      "seed_citations": 580,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5065196329",
+      "name": "Yasushi Yatabe",
+      "seed_citations": 569,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5100767499",
+      "name": "Qiang You",
+      "seed_citations": 560,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5058287032",
+      "name": "Malcolm K. Brenner",
+      "seed_citations": 560,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5006664647",
+      "name": "Jonathan Rosand",
+      "seed_citations": 554,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5023435796",
+      "name": "Zheng Guo",
+      "seed_citations": 549,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5039737701",
+      "name": "John M. Wright",
+      "seed_citations": 549,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5004950779",
+      "name": "Garrett M. Brodeur",
+      "seed_citations": 542,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5001440469",
+      "name": "David M. Langenau",
+      "seed_citations": 540,
+      "seed_papers": 4
+    },
+    {
+      "id": "A5020437681",
+      "name": "Mary Anne Bergman",
+      "seed_citations": 540,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5002107117",
+      "name": "Anton George Henssen",
+      "seed_citations": 538,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5064642378",
+      "name": "Jeffrey S. Dome",
+      "seed_citations": 530,
+      "seed_papers": 5
+    },
+    {
+      "id": "A5100402072",
+      "name": "Yu Chen",
+      "seed_citations": 520,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5080001646",
+      "name": "Val\u00e9rie Trichet",
+      "seed_citations": 516,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5036062620",
+      "name": "Rochelle Bagatell",
+      "seed_citations": 514,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5033765545",
+      "name": "Miguel N. Rivera",
+      "seed_citations": 511,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5089189433",
+      "name": "Oren Josh Becher",
+      "seed_citations": 504,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5021268165",
+      "name": "Tobias Meyer",
+      "seed_citations": 497,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5054890414",
+      "name": "Nicholas J. Dyson",
+      "seed_citations": 495,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5088332355",
+      "name": "Yongguang Tao",
+      "seed_citations": 484,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5090181153",
+      "name": "J C Chen",
+      "seed_citations": 481,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5072020303",
+      "name": "Eleni M. Tomazou",
+      "seed_citations": 476,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5079431259",
+      "name": "Piotr Stefan Czauderna",
+      "seed_citations": 474,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5066468457",
+      "name": "Christian S. Hinrichs",
+      "seed_citations": 466,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5016846083",
+      "name": "Isac Vasco Da Gama",
+      "seed_citations": 465,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5023649972",
+      "name": "Gianpietro Dotti",
+      "seed_citations": 463,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5026362990",
+      "name": "Alejandro Sweet-Cordero",
+      "seed_citations": 460,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5059962048",
+      "name": "Angelo Poletti",
+      "seed_citations": 457,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5025966304",
+      "name": "Cheng\u2010Chia Yu",
+      "seed_citations": 448,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5057538695",
+      "name": "Jun J.J. Yang",
+      "seed_citations": 447,
+      "seed_papers": 3
+    },
+    {
+      "id": "A5080589561",
+      "name": "Rajesh V. Thakker",
+      "seed_citations": 446,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5029331756",
+      "name": "Ali Shilatifard",
+      "seed_citations": 446,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5032391018",
+      "name": "Jan Ho\u0161ek",
+      "seed_citations": 445,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5084836766",
+      "name": "James Shorter",
+      "seed_citations": 444,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5005073779",
+      "name": "Timothy W. Corson",
+      "seed_citations": 440,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5058661277",
+      "name": "Hue H. Luu",
+      "seed_citations": 440,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5050651568",
+      "name": "Christopher D.\ufffdM. Fletcher",
+      "seed_citations": 432,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5044663377",
+      "name": "Abhaya Vivek Kulkarni",
+      "seed_citations": 429,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5008750803",
+      "name": "Suzanne J. Baker",
+      "seed_citations": 427,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5021296578",
+      "name": "Jeremy N. Rich",
+      "seed_citations": 425,
+      "seed_papers": 2
+    },
+    {
+      "id": "A5014536479",
+      "name": "Edward A. Neuwelt",
+      "seed_citations": 421,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5034072237",
+      "name": "Gurjeet Kaur",
+      "seed_citations": 419,
+      "seed_papers": 1
+    },
+    {
+      "id": "A5079552409",
+      "name": "Tara Olive Henderson",
+      "seed_citations": 418,
+      "seed_papers": 1
+    }
+  ]
+}
